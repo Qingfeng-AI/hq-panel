@@ -1,35 +1,35 @@
 {
   "status": "degraded",
-  "started_at": "2026-11-25T05:36:18.097551+00:00",
-  "as_of": "2026-11-25",
+  "started_at": "2026-11-26T05:19:40.441115+00:00",
+  "as_of": "2026-11-26",
   "sources": {
     "sofr": {
       "status": "ok",
       "tier": "core",
-      "rows": 2159,
-      "latest_observation": "2026-11-23"
+      "rows": 2160,
+      "latest_observation": "2026-11-24"
     },
     "admin_rate": {
       "status": "ok",
       "tier": "core",
-      "rows": 3160,
-      "latest_observation": "2026-11-25"
+      "rows": 3161,
+      "latest_observation": "2026-11-26"
     },
     "trust": {
       "status": "ok",
       "tier": "core",
-      "rows": 4320,
+      "rows": 4321,
       "latest_observation": "2026-11-20",
       "latest_observations": {
-        "DGS10": "2026-11-23",
+        "DGS10": "2026-11-24",
         "DTWEXBGS": "2026-11-20"
       }
     },
     "repo_ops": {
       "status": "ok",
       "tier": "optional",
-      "rows": 2330,
-      "latest_observation": "2026-11-24"
+      "rows": 2332,
+      "latest_observation": "2026-11-25"
     },
     "auctions": {
       "status": "failed",
@@ -49,7 +49,7 @@
       "latest_observation": "2026-11-17"
     }
   },
-  "completed_at": "2026-11-25T05:37:39.351485+00:00",
+  "completed_at": "2026-11-26T05:19:58.221353+00:00",
   "degraded": [
     "auctions: 500 Server Error:  for url: https://www.treasurydirect.gov/TA_WS/securities/search?startDate=2016-01-01&endDate=2016-12-31&dateFieldName=auctionDate&compact=false&format=json"
   ]
