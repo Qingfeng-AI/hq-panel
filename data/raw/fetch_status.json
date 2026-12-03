@@ -1,35 +1,35 @@
 {
   "status": "degraded",
-  "started_at": "2026-12-02T18:24:09.068877+00:00",
-  "as_of": "2026-12-02",
+  "started_at": "2026-12-03T22:14:39.927237+00:00",
+  "as_of": "2026-12-03",
   "sources": {
     "sofr": {
       "status": "ok",
       "tier": "core",
-      "rows": 2164,
-      "latest_observation": "2026-12-01"
+      "rows": 2165,
+      "latest_observation": "2026-12-02"
     },
     "admin_rate": {
       "status": "ok",
       "tier": "core",
-      "rows": 3167,
-      "latest_observation": "2026-12-02"
+      "rows": 3168,
+      "latest_observation": "2026-12-03"
     },
     "trust": {
       "status": "ok",
       "tier": "core",
-      "rows": 4328,
+      "rows": 4330,
       "latest_observation": "2026-11-27",
       "latest_observations": {
-        "DGS10": "2026-11-30",
+        "DGS10": "2026-12-02",
         "DTWEXBGS": "2026-11-27"
       }
     },
     "repo_ops": {
       "status": "ok",
       "tier": "optional",
-      "rows": 2339,
-      "latest_observation": "2026-12-02"
+      "rows": 2342,
+      "latest_observation": "2026-12-03"
     },
     "auctions": {
       "status": "failed",
@@ -39,8 +39,8 @@
     "buybacks": {
       "status": "ok",
       "tier": "optional",
-      "rows": 198,
-      "latest_observation": "2026-11-19"
+      "rows": 199,
+      "latest_observation": "2026-12-02"
     },
     "cftc": {
       "status": "ok",
@@ -49,7 +49,7 @@
       "latest_observation": "2026-11-24"
     }
   },
-  "completed_at": "2026-12-02T18:24:37.416106+00:00",
+  "completed_at": "2026-12-03T22:15:06.725160+00:00",
   "degraded": [
     "auctions: 500 Server Error:  for url: https://www.treasurydirect.gov/TA_WS/securities/search?startDate=2016-01-01&endDate=2016-12-31&dateFieldName=auctionDate&compact=false&format=json"
   ]
