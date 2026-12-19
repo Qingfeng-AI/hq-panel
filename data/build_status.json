@@ -1,10 +1,10 @@
 {
   "status": "degraded",
-  "generated_at": "2026-12-18T02:37:37.941558+00:00",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-19T02:29:44.685994+00:00",
+  "as_of": "2026-12-19",
   "data_kind": "real",
   "latest_cqi_date": "2026-12-18",
-  "component_count": 4,
+  "component_count": 5,
   "missing_components": [
     "拍卖吸收度"
   ],
@@ -12,30 +12,30 @@
     "sofr": {
       "status": "ok",
       "tier": "core",
-      "rows": 2175,
-      "latest_observation": "2026-12-16"
+      "rows": 2176,
+      "latest_observation": "2026-12-17"
     },
     "admin_rate": {
       "status": "ok",
       "tier": "core",
-      "rows": 3183,
-      "latest_observation": "2026-12-18"
+      "rows": 3184,
+      "latest_observation": "2026-12-19"
     },
     "trust": {
       "status": "ok",
       "tier": "core",
-      "rows": 4350,
+      "rows": 4351,
       "latest_observation": "2026-12-11",
       "latest_observations": {
-        "DGS10": "2026-12-16",
+        "DGS10": "2026-12-17",
         "DTWEXBGS": "2026-12-11"
       }
     },
     "repo_ops": {
       "status": "ok",
       "tier": "optional",
-      "rows": 2362,
-      "latest_observation": "2026-12-17"
+      "rows": 2364,
+      "latest_observation": "2026-12-18"
     },
     "auctions": {
       "status": "failed",
@@ -45,14 +45,14 @@
     "buybacks": {
       "status": "ok",
       "tier": "optional",
-      "rows": 202,
-      "latest_observation": "2026-12-16"
+      "rows": 203,
+      "latest_observation": "2026-12-17"
     },
     "cftc": {
       "status": "ok",
       "tier": "optional",
-      "rows": 2858,
-      "latest_observation": "2026-12-14"
+      "rows": 2863,
+      "latest_observation": "2026-12-16"
     }
   }
 }
