@@ -1,7 +1,7 @@
 {
   "status": "degraded",
-  "generated_at": "2026-12-25T03:18:37.101139+00:00",
-  "as_of": "2026-12-25",
+  "generated_at": "2026-12-26T03:15:57.469717+00:00",
+  "as_of": "2026-12-26",
   "data_kind": "real",
   "latest_cqi_date": "2026-12-25",
   "component_count": 4,
@@ -18,8 +18,8 @@
     "admin_rate": {
       "status": "ok",
       "tier": "core",
-      "rows": 3190,
-      "latest_observation": "2026-12-25"
+      "rows": 3191,
+      "latest_observation": "2026-12-26"
     },
     "trust": {
       "status": "ok",

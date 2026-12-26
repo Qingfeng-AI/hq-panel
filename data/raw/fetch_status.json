@@ -1,7 +1,7 @@
 {
   "status": "degraded",
-  "started_at": "2026-12-25T03:18:17.622567+00:00",
-  "as_of": "2026-12-25",
+  "started_at": "2026-12-26T03:15:38.821123+00:00",
+  "as_of": "2026-12-26",
   "sources": {
     "sofr": {
       "status": "ok",
@@ -12,8 +12,8 @@
     "admin_rate": {
       "status": "ok",
       "tier": "core",
-      "rows": 3190,
-      "latest_observation": "2026-12-25"
+      "rows": 3191,
+      "latest_observation": "2026-12-26"
     },
     "trust": {
       "status": "ok",
@@ -49,7 +49,7 @@
       "latest_observation": "2026-12-21"
     }
   },
-  "completed_at": "2026-12-25T03:18:36.986450+00:00",
+  "completed_at": "2026-12-26T03:15:57.297876+00:00",
   "degraded": [
     "auctions: 500 Server Error:  for url: https://www.treasurydirect.gov/TA_WS/securities/search?startDate=2016-01-01&endDate=2016-12-31&dateFieldName=auctionDate&compact=false&format=json"
   ]
