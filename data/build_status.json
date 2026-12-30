@@ -1,9 +1,9 @@
 {
   "status": "degraded",
-  "generated_at": "2026-12-26T03:15:57.469717+00:00",
-  "as_of": "2026-12-26",
+  "generated_at": "2026-12-30T03:39:52.906778+00:00",
+  "as_of": "2026-12-30",
   "data_kind": "real",
-  "latest_cqi_date": "2026-12-25",
+  "latest_cqi_date": "2026-12-30",
   "component_count": 4,
   "missing_components": [
     "拍卖吸收度"
@@ -12,30 +12,30 @@
     "sofr": {
       "status": "ok",
       "tier": "core",
-      "rows": 2180,
-      "latest_observation": "2026-12-23"
+      "rows": 2182,
+      "latest_observation": "2026-12-28"
     },
     "admin_rate": {
       "status": "ok",
       "tier": "core",
-      "rows": 3191,
-      "latest_observation": "2026-12-26"
+      "rows": 3195,
+      "latest_observation": "2026-12-30"
     },
     "trust": {
       "status": "ok",
       "tier": "core",
-      "rows": 4359,
-      "latest_observation": "2026-12-18",
+      "rows": 4366,
+      "latest_observation": "2026-12-24",
       "latest_observations": {
-        "DGS10": "2026-12-22",
-        "DTWEXBGS": "2026-12-18"
+        "DGS10": "2026-12-28",
+        "DTWEXBGS": "2026-12-24"
       }
     },
     "repo_ops": {
       "status": "ok",
       "tier": "optional",
-      "rows": 2372,
-      "latest_observation": "2026-12-24"
+      "rows": 2376,
+      "latest_observation": "2026-12-29"
     },
     "auctions": {
       "status": "failed",
